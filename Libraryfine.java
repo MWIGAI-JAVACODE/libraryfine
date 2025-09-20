@@ -1,3 +1,6 @@
+//Name:Jentrix Mwigai
+//Reg No: J77-11431-2024
+//Description: A program to compute the library fine
 import java.util.Scanner;
 
 public class LibraryFine {
@@ -51,3 +54,4 @@ public class LibraryFine {
      
     }
 }
+
